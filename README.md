@@ -16,4 +16,4 @@ This is a simple portfolio website created as part of a practical exercise on **
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/portfolio-website.git
+   git clone https://github.com/urjamehta21/portfolio-website.git
