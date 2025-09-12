@@ -1,0 +1,12 @@
+# Node modules (if using npm later)
+node_modules/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build folders
+dist/
